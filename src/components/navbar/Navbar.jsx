@@ -9,7 +9,7 @@ import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 
-import CV from "../../assets/pdf/CV-Jehovanie-RAMANDRIJOEL.pdf";
+import CV from "../../assets/pdf/CV_Jehovanie_RAMANDRIJOEL.pdf";
 
 /** Sections observées pour l'état actif ; hors composant, la référence est stable. */
 const SECTIONS = ["home", "about", "service", "experience", "project", "contact"];

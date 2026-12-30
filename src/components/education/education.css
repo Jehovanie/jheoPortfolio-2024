@@ -1,0 +1,57 @@
+.education__container {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 1.5rem;
+	padding: 2.5rem 0 5rem;
+}
+
+.education__card {
+	padding: 1.6rem;
+	border-radius: 1.2rem;
+	background: var(--color-bg-variant);
+}
+
+.education__card-title {
+	margin-bottom: 1.2rem;
+	color: var(--color-primary);
+	/* Annule le `word-break: break-all` global sur les titres. */
+	word-break: normal;
+}
+
+.education__list {
+	display: flex;
+	flex-direction: column;
+	gap: 1.1rem;
+}
+
+.education__degree {
+	display: flex;
+	gap: 1.2rem;
+}
+
+.education__year {
+	color: var(--color-primary);
+	font-weight: 600;
+}
+
+.education__language {
+	display: flex;
+	justify-content: space-between;
+	gap: 1rem;
+}
+
+.education__name {
+	font-weight: 600;
+	line-height: 1.5;
+}
+
+.education__detail {
+	font-size: 0.88rem;
+	color: var(--color-light);
+}
+
+@media (min-width: 839px) {
+	.education__container {
+		grid-template-columns: 2fr 1fr;
+	}
+}

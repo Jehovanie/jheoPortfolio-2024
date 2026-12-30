@@ -17,7 +17,7 @@ Deployment is Netlify (`netlify.toml`): build command `npm install && npm run bu
 
 Single-page React portfolio (Vite, plain JS/JSX — no TypeScript despite the `@types/*` dev deps). The whole site is one scrolling page; there is no router.
 
-- **Composition is top-down and static.** `main.jsx` → `App.jsx` → `Page/Home.jsx`. `Home.jsx` is the layout manifest: it renders every section in order (`Navbar`, `Presentation`, `About`, `Service`, `Experience`, `Timeline`, `Project`, `Ending`, `Footer`) plus a floating `Messenger`. To add or reorder a section, edit `Home.jsx`.
+- **Composition is top-down and static.** `main.jsx` → `App.jsx` → `Page/Home.jsx`. `Home.jsx` is the layout manifest: it renders every section in order (`Navbar`, `Presentation`, `About`, `Service`, `Experience`, `Timeline`, `Education`, `Project`, `Ending`, `Footer`) plus a floating `Messenger`. To add or reorder a section, edit `Home.jsx`.
 - **Components live in `src/components/<name>/`**, each a `Name.jsx` + `name.css` pair. CSS is plain (imported per-component, globally scoped — no CSS modules), so class names are effectively global; keep them namespaced by section.
 - **Scroll animations** go through `src/hooks/useScrollAnimation.js` (GSAP + `ScrollTrigger`, registered once in that file). `useScrollAnimation(ref, opts)` animates one element; `useScrollAnimationChildren(ref, opts)` staggers an element's direct children. Both clean up their own ScrollTriggers on unmount. Prefer these hooks over calling GSAP directly so cleanup stays consistent.
 
@@ -36,5 +36,5 @@ Single-page React portfolio (Vite, plain JS/JSX — no TypeScript despite the `@
 
 ## Known gotchas
 
-- `emailjs-com` is a dependency but the contact form in `components/messenger/Messenger.jsx` actually uses a `mailto:` link — and that link still points at the placeholder `votreemail@example.com`. Wire up the real address/EmailJS before treating the form as functional.
-- Two CVs exist under `src/assets/pdf/` with near-identical names (`CV_Jehovanie_RAMANDRIJOEL.pdf` vs `CV-Jehovanie-RAMANDRIJOEL.pdf`); the Messenger imports the hyphenated one. Check which is current before swapping.
+- `emailjs-com` is a dependency but the contact form in `components/messenger/Messenger.jsx` actually uses a `mailto:` link, so it only opens the visitor's mail client. Wire up EmailJS if messages must be sent directly.
+- Two CVs exist under `src/assets/pdf/` with near-identical names. `CV_Jehovanie_RAMANDRIJOEL.pdf` (underscores, French) is the current one: every download button imports it and the site copy follows it. `CV-Jehovanie-RAMANDRIJOEL.pdf` (hyphens, English) is an older version, no longer imported.

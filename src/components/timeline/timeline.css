@@ -138,6 +138,28 @@
   margin-top: 0.3rem;
 }
 
+/* ===== HIGHLIGHTS ===== */
+.timeline_highlights {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  line-height: 1.5;
+  color: var(--color-light);
+}
+
+.timeline_highlights li {
+  position: relative;
+  padding-left: 1rem;
+}
+
+.timeline_highlights li::before {
+  content: "–";
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+}
+
 /* ===== TECH TAGS ===== */
 .timeline_techs {
   display: flex;

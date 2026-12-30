@@ -1,4 +1,5 @@
 import About from "../components/about/About";
+import Education from "../components/education/Education";
 import Ending from "../components/ending/Ending";
 import Experience from "../components/experience/Experience";
 import Footer from "../components/footer/Footer";
@@ -33,6 +34,9 @@ const Home = () => {
 				</div>
 				<div className="content_timeline">
 					<Timeline />
+				</div>
+				<div className="content_education">
+					<Education />
 				</div>
 				<div className="content_ending">
 					<Ending />

@@ -1,5 +1,5 @@
 import { useTranslation } from "react-i18next";
-import CV from "./../../../../assets/pdf/CV-Jehovanie-RAMANDRIJOEL.pdf";
+import CV from "./../../../../assets/pdf/CV_Jehovanie_RAMANDRIJOEL.pdf";
 import { GoDownload } from "react-icons/go";
 
 const BtnCv = () => {

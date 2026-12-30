@@ -4,7 +4,7 @@ import "./messenger.css";
 import { BsMessenger, BsWhatsapp } from "react-icons/bs";
 import { MdClose, MdEmail, MdSend } from "react-icons/md";
 import { FaDownload } from "react-icons/fa";
-import CV from "../../assets/pdf/CV-Jehovanie-RAMANDRIJOEL.pdf";
+import CV from "../../assets/pdf/CV_Jehovanie_RAMANDRIJOEL.pdf";
 
 const Messenger = () => {
 	const { t } = useTranslation();
@@ -31,7 +31,7 @@ const Messenger = () => {
 	const handleSubmit = (e) => {
 		e.preventDefault();
 		// Envoyer le message par email
-		const mailtoLink = `mailto:votreemail@example.com?subject=Message de ${formData.name}&body=${encodeURIComponent(
+		const mailtoLink = `mailto:jehovanieram@gmail.com?subject=${encodeURIComponent(`Message de ${formData.name}`)}&body=${encodeURIComponent(
 			`Nom: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
 		)}`;
 		window.location.href = mailtoLink;
@@ -59,7 +59,7 @@ const Messenger = () => {
 	};
 
 	const handleEmail = () => {
-		window.location.href = "mailto:votreemail@example.com";
+		window.location.href = "mailto:jehovanieram@gmail.com";
 	};
 
 	return (

@@ -51,6 +51,11 @@ const Timeline = () => {
                                     <span className="timeline_location"> · {item.location}</span>
                                 </p>
                                 <p className="timeline_description">{item.description}</p>
+                                <ul className="timeline_highlights">
+                                    {item.highlights.map((highlight) => (
+                                        <li key={highlight}>{highlight}</li>
+                                    ))}
+                                </ul>
                                 <div className="timeline_techs">
                                     {item.techs.map((tech) => (
                                         <span key={tech} className="timeline_tech_tag">

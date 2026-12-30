@@ -97,6 +97,7 @@ export const getProjects = (t) => [
 			"TypeScript",
 			"Symfony",
 			"API Platform",
+			"MySQL",
 			"PostgreSQL",
 			"NodeJS",
 			"Mercure",

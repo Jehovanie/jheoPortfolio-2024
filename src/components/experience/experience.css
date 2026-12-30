@@ -51,7 +51,8 @@
   transition: var(--transition);
 }
 
-.experience__tech img {
+.experience__tech img,
+.experience__tech-icon {
   width: 36px;
   height: 36px;
   object-fit: contain;
@@ -99,7 +100,8 @@
     gap: 2.75rem;
   }
 
-  .experience__tech img {
+  .experience__tech img,
+  .experience__tech-icon {
     width: 42px;
     height: 42px;
   }
