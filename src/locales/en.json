@@ -12,6 +12,8 @@
 			"project": "Projects",
 			"contact": "Contact",
 			"language": "Language",
+			"lightTheme": "Switch to light theme",
+			"darkTheme": "Switch to dark theme",
 			"openMenu": "Open menu",
 			"closeMenu": "Close menu"
 		},

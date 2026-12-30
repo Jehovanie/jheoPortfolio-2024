@@ -1,6 +1,7 @@
 import { RiMenu2Line } from "react-icons/ri";
 import { RiMenu3Fill } from "react-icons/ri";
 import { GoDownload } from "react-icons/go";
+import { FiMoon, FiSun } from "react-icons/fi";
 import PropTypes from "prop-types";
 
 import "./navbar.css";
@@ -8,6 +9,7 @@ import { useEffect, useState, useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
+import { useTheme } from "../../hooks/useTheme";
 
 import CV from "../../assets/pdf/CV_Jehovanie_RAMANDRIJOEL.pdf";
 
@@ -46,6 +48,8 @@ IconMenuMobile.propTypes = {
 
 const Navbar = () => {
 	const { t, i18n } = useTranslation();
+	const { theme, toggleTheme } = useTheme();
+	const themeLabel = theme === "dark" ? t("navbar.lightTheme") : t("navbar.darkTheme");
 	const [activeNav, setActiveNav] = useState("#home");
 	const [isShowListMenu, setIsShowListMenu] = useState(false);
 	/* `i18n.language` peut valoir "fr-FR" : on ne garde que le code court. */
@@ -193,9 +197,19 @@ const Navbar = () => {
 						))}
 					</div>
 
+					{/* L'icône montre le thème vers lequel on bascule. */}
+					<button
+						type="button"
+						className="theme_toggle"
+						onClick={toggleTheme}
+						aria-label={themeLabel}
+						title={themeLabel}>
+						{theme === "dark" ? <FiSun aria-hidden="true" /> : <FiMoon aria-hidden="true" />}
+					</button>
+
 					{/* Le CV est l'action la plus recherchée : accessible depuis toutes
 					    les sections, sans ouvrir le menu ni descendre dans la page. */}
-					<a href={CV} download className="navbar__cv" title={t("cv.download")}>
+					<a href={CV} download className="navbar__cv" title={t("cv.download")} aria-label={t("cv.download")}>
 						<GoDownload aria-hidden="true" />
 						<span>{t("cv.short")}</span>
 					</a>

@@ -13,13 +13,14 @@
 	background: var(--color-bg-variant);
 	padding: 2.4rem 3rem;
 	border-radius: 2rem;
-	border: 1px solid transparent;
+	border: 1px solid var(--card-border);
+	box-shadow: var(--card-shadow);
 	transition: var(--transition);
-	height: 495px;
 }
 
 .service_container > div:hover {
-	background: transparent;
+	background: var(--card-hover-bg);
+	box-shadow: var(--card-hover-shadow);
 	border-color: var(--color-primary-variant);
 	cursor: default;
 }
@@ -44,7 +45,8 @@
 	justify-content: center;
 	align-items: center;
 	border-radius: 50%;
-	background-color: var(--color-bg);
+	background: var(--icon-disc-bg);
+	color: var(--icon-disc-color);
 }
 
 .card_body h3 {
@@ -53,6 +55,10 @@
 
 .service_container > div:hover .content_icon {
 	background: var(--color-bg-variant);
+}
+
+[data-theme="light"] .service_container > div:hover .content_icon {
+	background: var(--icon-disc-bg);
 }
 
 .card_icon {
@@ -92,7 +98,6 @@
 
 	.card_container {
 		padding: 1.5rem 1.5rem;
-		height: 325px;
 	}
 
 	.card_icon {
@@ -110,32 +115,17 @@
 	.service_container {
 		grid-template-columns: 1fr;
 	}
-
-	.card_container {
-		height: 315px;
-	}
 }
 
 @media (min-width: 500px) {
 	.card_container {
 		padding: 2rem;
-		height: 325px;
-	}
-}
-
-@media (min-width: 700px) {
-	.card_container {
-		height: 280px;
 	}
 }
 
 @media (min-width: 839px) {
 	.service_container {
 		grid-template-columns: 1fr 1fr;
-	}
-
-	.card_container {
-		height: 345px;
 	}
 }
 
@@ -148,38 +138,18 @@
 		width: 100px;
 		height: 100px;
 	}
-
-	.card_container {
-		height: 355px;
-	}
 }
 
-@media (min-width: 1320px) {
-	.card_container {
-		height: 335px;
-	}
+/* En clair, le disque teinté porte la forme : l'icône peut respirer dedans. */
+[data-theme="light"] .card_icon {
+	font-size: 2.4rem;
 }
 
-@media (min-width: 1450px) {
-	.card_container {
-		height: 340px;
-	}
+[data-theme="light"] .content_icon {
+	width: 80px;
+	height: 80px;
 }
 
-@media (min-width: 1500px) {
-    .card_container {
-        height: 315px;
-    }
-}
-
-@media (min-width: 1650px) {
-	.card_container {
-        height: 310px;
-	}
-}
-
-@media (min-width: 1750px) {
-	.card_container {
-        height: 305px;
-	}
+[data-theme="light"] .card_body p {
+	color: var(--color-light);
 }

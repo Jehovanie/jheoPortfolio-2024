@@ -61,7 +61,7 @@ const techGroups = [
 			{ name: "FastAPI", Icon: SiFastapi, color: "#009688" },
 			{ name: "Node.js", icon: nodejs },
 			{ name: "Next.js", icon: nextjs },
-			{ name: "Mercure", Icon: TbBolt, color: "#ffd166" },
+			{ name: "Mercure", Icon: TbBolt, color: "#f5a623" },
 			{ name: "Stripe", Icon: SiStripe, color: "#8f88ff" },
 		],
 	},
@@ -89,7 +89,7 @@ const techGroups = [
 	{
 		id: "languages",
 		items: [
-			{ name: "Python", Icon: SiPython, color: "#ffd43b" },
+			{ name: "Python", Icon: SiPython, color: "#4b8bbe" },
 			{ name: "PHP", icon: php },
 			{ name: "TypeScript", icon: typescript },
 			{ name: "JavaScript", icon: javascript },

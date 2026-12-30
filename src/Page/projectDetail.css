@@ -5,8 +5,8 @@
    ══════════════════════════════════════════════════════════════ */
 
 .pd {
-	--pd-surface: rgba(255, 255, 255, 0.035);
-	--pd-border: rgba(255, 255, 255, 0.09);
+	--pd-surface: rgba(var(--rgb-contrast), 0.035);
+	--pd-border: rgba(var(--rgb-contrast), 0.09);
 	--pd-nav-offset: 4rem;
 
 	display: flex;
@@ -23,7 +23,7 @@
 	right: 0;
 	height: 2px;
 	z-index: 999;
-	background: rgba(255, 255, 255, 0.07);
+	background: rgba(var(--rgb-contrast), 0.07);
 }
 
 .pd-progress span {
@@ -31,7 +31,7 @@
 	height: 100%;
 	width: 100%;
 	transform-origin: left center;
-	background: linear-gradient(90deg, var(--color-primary), #a78bfa);
+	background: linear-gradient(90deg, var(--color-primary), var(--color-violet));
 }
 
 /* ── Fil d'Ariane collant ── */
@@ -40,7 +40,7 @@
 	/* +2px : laisse passer la barre de progression fixée juste au-dessus. */
 	top: calc(var(--pd-nav-offset) + 2px);
 	z-index: 900;
-	background: rgba(31, 31, 56, 0.82);
+	background: rgba(var(--rgb-bg), 0.82);
 	backdrop-filter: blur(14px);
 	-webkit-backdrop-filter: blur(14px);
 	border-bottom: 1px solid var(--pd-border);
@@ -100,7 +100,7 @@
 
 .pd-crumb__trail li + li::before {
 	content: "/";
-	color: rgba(255, 255, 255, 0.25);
+	color: rgba(var(--rgb-contrast), 0.25);
 }
 
 .pd-crumb__trail a {
@@ -169,7 +169,7 @@
 }
 
 .pd-hero__dot {
-	color: rgba(255, 255, 255, 0.3);
+	color: rgba(var(--rgb-contrast), 0.3);
 }
 
 .pd-hero__title {
@@ -240,7 +240,7 @@
 	border-radius: 1.25rem;
 	overflow: hidden;
 	border: 1px solid var(--pd-border);
-	box-shadow: 0 28px 70px rgba(0, 0, 0, 0.55);
+	box-shadow: 0 28px 70px rgba(0, 0, 0, calc(0.55 * var(--shadow-strength)));
 	transform: perspective(1200px) rotateY(-6deg) rotateX(2deg);
 	transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
 }
@@ -301,7 +301,7 @@
 }
 
 .pd-section + .pd-section {
-	border-top: 1px solid rgba(255, 255, 255, 0.06);
+	border-top: 1px solid rgba(var(--rgb-contrast), 0.06);
 	padding-top: 2.2rem;
 }
 
@@ -340,7 +340,7 @@
 
 .pd-section__text--lead {
 	font-size: 1.05rem;
-	color: rgba(255, 255, 255, 0.78);
+	color: rgba(var(--rgb-contrast), 0.78);
 }
 
 /* ── Fonctionnalités numérotées ── */
@@ -413,7 +413,7 @@
 	margin: 0;
 	padding: 0;
 	list-style: none;
-	border-left: 1px solid rgba(255, 255, 255, 0.1);
+	border-left: 1px solid rgba(var(--rgb-contrast), 0.1);
 }
 
 .pd-toc a {
@@ -452,8 +452,8 @@
 	border-radius: 2rem;
 	font-size: 0.72rem;
 	color: var(--color-light);
-	background: rgba(255, 255, 255, 0.05);
-	border: 1px solid rgba(255, 255, 255, 0.08);
+	background: rgba(var(--rgb-contrast), 0.05);
+	border: 1px solid rgba(var(--rgb-contrast), 0.08);
 }
 
 .pd-aside__stack li img {
@@ -482,7 +482,7 @@
 
 .pd-aside__links a:hover {
 	color: var(--color-white);
-	background: rgba(255, 255, 255, 0.05);
+	background: rgba(var(--rgb-contrast), 0.05);
 	border-color: var(--pd-border);
 }
 
@@ -532,7 +532,7 @@
 .pd-shot:hover {
 	transform: translateY(-4px);
 	border-color: var(--color-primary-variant);
-	box-shadow: 0 16px 40px rgba(0, 0, 0, 0.5);
+	box-shadow: 0 16px 40px rgba(0, 0, 0, calc(0.5 * var(--shadow-strength)));
 }
 
 .pd-shot img {
@@ -895,4 +895,26 @@
 	.pd-section__title {
 		font-size: 1.28rem;
 	}
+}
+
+/* ══════════════════ Thème clair ══════════════════ */
+[data-theme="light"] .pd {
+	--pd-surface: #fff;
+	--pd-border: var(--card-border);
+}
+
+/* Laisse la place à l'ombre du bouton, que le hero rogne. */
+[data-theme="light"] .pd-hero {
+	padding-bottom: 1.8rem;
+}
+
+[data-theme="light"] .pd-fact,
+[data-theme="light"] .pd-card,
+[data-theme="light"] .pd-sibling,
+[data-theme="light"] .pd-outro {
+	box-shadow: var(--card-shadow);
+}
+
+[data-theme="light"] .pd-shot {
+	background: #fff;
 }

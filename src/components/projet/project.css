@@ -29,7 +29,7 @@
 	border-radius: 1.25rem;
 	overflow: hidden;
 	background: var(--color-bg-variant);
-	border: 1px solid rgba(255, 255, 255, 0.07);
+	border: 1px solid rgba(var(--rgb-contrast), 0.07);
 	box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
 	color: inherit;
 	text-decoration: none;
@@ -83,8 +83,9 @@
 .project__item-year {
 	left: 0.8rem;
 	bottom: 0.8rem;
-	color: var(--color-primary);
-	border-color: var(--color-primary-variant);
+	/* Posée sur un voile sombre : couleur fixe, reprise plus bas en thème clair. */
+	color: #4db5ff;
+	border-color: rgba(77, 181, 255, 0.4);
 }
 
 .project__item-count {
@@ -147,9 +148,9 @@
 	padding: 0.22rem 0.58rem;
 	border-radius: 2rem;
 	font-size: 0.7rem;
-	color: rgba(255, 255, 255, 0.78);
-	background: rgba(255, 255, 255, 0.07);
-	border: 1px solid rgba(255, 255, 255, 0.1);
+	color: rgba(var(--rgb-contrast), 0.78);
+	background: rgba(var(--rgb-contrast), 0.07);
+	border: 1px solid rgba(var(--rgb-contrast), 0.1);
 }
 
 .project__item-stack li img {
@@ -170,7 +171,7 @@
 	/* Colle le CTA en bas : toutes les cartes d'une rangée l'alignent. */
 	margin-top: auto;
 	padding-top: 0.9rem;
-	border-top: 1px solid rgba(255, 255, 255, 0.08);
+	border-top: 1px solid rgba(var(--rgb-contrast), 0.08);
 	font-size: 0.82rem;
 	font-weight: 500;
 	letter-spacing: 0.02em;
@@ -213,7 +214,7 @@
 	background: var(--color-primary);
 	color: var(--color-bg);
 	transform: translateY(-3px);
-	box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+	box-shadow: 0 8px 24px rgba(0, 0, 0, calc(0.35 * var(--shadow-strength)));
 }
 
 /* ── Accessibilité clavier ── */
@@ -242,4 +243,33 @@
 		gap: 1.75rem;
 		padding-top: 2rem;
 	}
+}
+
+/* ── Thème clair ── */
+[data-theme="light"] .project__item-link {
+	border-color: var(--card-border);
+	box-shadow: var(--card-shadow);
+}
+
+[data-theme="light"] .project__item-link:hover {
+	border-color: var(--color-primary-variant);
+	box-shadow: var(--card-hover-shadow);
+}
+
+[data-theme="light"] .project__item-media {
+	border-bottom: 1px solid var(--card-border);
+}
+
+[data-theme="light"] .project__item-year,
+[data-theme="light"] .project__item-count {
+	color: var(--color-primary);
+	font-weight: 600;
+	background: rgba(255, 255, 255, 0.92);
+	border-color: var(--card-border);
+}
+
+[data-theme="light"] .project__item-stack li {
+	color: var(--color-light);
+	background: var(--tag-bg);
+	border-color: transparent;
 }

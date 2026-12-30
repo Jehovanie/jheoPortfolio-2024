@@ -59,7 +59,7 @@
 }
 
 .skills-orbit__core-icon {
-	color: var(--color-white);
+	color: #fff;
 	font-size: 1.1rem;
 	font-size: 8cqw;
 }
@@ -82,14 +82,14 @@
 	font-size: 4.6cqw;
 	color: var(--color-bg);
 	background: var(--color-white);
-	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, calc(0.3 * var(--shadow-strength)));
 	transition: var(--transition);
 }
 
 .skills-orbit__node:hover {
 	color: var(--color-white);
 	background: var(--color-bg);
-	box-shadow: 0 0 0 2px var(--color-primary), 0 4px 14px rgba(0, 0, 0, 0.35);
+	box-shadow: 0 0 0 2px var(--color-primary), 0 4px 14px rgba(0, 0, 0, calc(0.35 * var(--shadow-strength)));
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -110,4 +110,20 @@
 	.skills-orbit {
 		max-width: 320px;
 	}
+}
+
+/* ── Thème clair : pastilles blanches cerclées, plutôt que des disques noirs ── */
+[data-theme="light"] .skills-orbit__core {
+	background: linear-gradient(145deg, #3f9bf5, #1257b8);
+}
+
+[data-theme="light"] .skills-orbit__node {
+	color: var(--color-white);
+	background: #fff;
+	box-shadow: 0 0 0 1px var(--card-border), 0 8px 20px rgba(20, 32, 74, 0.12);
+}
+
+[data-theme="light"] .skills-orbit__node:hover {
+	color: #fff;
+	background: var(--color-primary);
 }

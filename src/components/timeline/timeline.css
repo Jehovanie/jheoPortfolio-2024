@@ -76,7 +76,8 @@
 /* ===== CARD ===== */
 .timeline_card {
   background: var(--color-bg-variant);
-  border: 1px solid var(--color-bg-variant);
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
   border-radius: 1.2rem;
   padding: 1.4rem 1.6rem;
   transition: var(--transition);
@@ -87,7 +88,8 @@
 
 .timeline_card:hover {
   border-color: var(--color-primary-variant);
-  background: transparent;
+  background: var(--card-hover-bg);
+  box-shadow: var(--card-hover-shadow);
 }
 
 /* ===== TYPE BADGE ===== */
@@ -172,7 +174,7 @@
   font-size: 0.7rem;
   padding: 0.2rem 0.6rem;
   border-radius: 999px;
-  background: rgba(77, 181, 255, 0.1);
+  background: var(--tag-bg);
   color: var(--color-primary);
   border: 1px solid var(--color-primary-variant);
 }
@@ -206,4 +208,8 @@
     left: 3px;
     right: auto;
   }
+}
+
+[data-theme="light"] .timeline_tech_tag {
+  border-color: transparent;
 }

@@ -192,3 +192,22 @@ header {
 		padding-top: 10rem;
 	}
 }
+
+/* ── Thème clair ── */
+[data-theme="light"] #home {
+	background: radial-gradient(ellipse at 78% 38%, rgba(77, 181, 255, 0.28), transparent 52%),
+		linear-gradient(#e4effd, var(--color-bg));
+}
+
+[data-theme="light"] .dev {
+	background-color: #fff;
+	box-shadow: 0 24px 60px rgba(18, 70, 150, 0.22);
+}
+
+[data-theme="light"] .content__name h2 {
+	font-weight: 600;
+}
+
+[data-theme="light"] .content__name p {
+	color: var(--color-light);
+}

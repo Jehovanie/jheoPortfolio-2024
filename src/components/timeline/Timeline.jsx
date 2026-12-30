@@ -6,9 +6,9 @@ import "./timeline.css";
 const typeColors = {
     Emploi: "var(--color-primary)",
     Job: "var(--color-primary)",
-    Personnel: "#a78bfa",
-    Personal: "#a78bfa",
-    Freelance: "#34d399",
+    Personnel: "var(--color-violet)",
+    Personal: "var(--color-violet)",
+    Freelance: "var(--color-green)",
 };
 
 const Timeline = () => {

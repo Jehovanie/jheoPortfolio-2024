@@ -21,6 +21,13 @@ Single-page React portfolio (Vite, plain JS/JSX — no TypeScript despite the `@
 - **Components live in `src/components/<name>/`**, each a `Name.jsx` + `name.css` pair. CSS is plain (imported per-component, globally scoped — no CSS modules), so class names are effectively global; keep them namespaced by section.
 - **Scroll animations** go through `src/hooks/useScrollAnimation.js` (GSAP + `ScrollTrigger`, registered once in that file). `useScrollAnimation(ref, opts)` animates one element; `useScrollAnimationChildren(ref, opts)` staggers an element's direct children. Both clean up their own ScrollTriggers on unmount. Prefer these hooks over calling GSAP directly so cleanup stays consistent.
 
+## Theming
+
+- Light/dark via `data-theme` on `<html>`: set before first paint by the inline script in `index.html`, then managed by `src/hooks/useTheme.js` (toggle in `Navbar.jsx`). Default is the OS theme; `localStorage["theme"]` is only stored when the visitor picks the other one.
+- Colours are CSS variables defined per theme in `src/index.css`. Do not hardcode colours in components; use `rgba(var(--rgb-contrast), <alpha>)` for translucent layers. `--color-white` is the strong text colour and turns dark in the light theme.
+- Cards use `--card-border`, `--card-shadow`, `--card-hover-bg` and `--card-hover-shadow` (no-ops in dark). Light-only tweaks sit at the end of each component CSS under `[data-theme="light"]`.
+- `data-theme="dark"` on an element keeps that block dark in both themes (used by `Ending` and the project lightbox).
+
 ## Internationalization
 
 - i18n is initialized in `src/i18n.js` and imported for its side effect in `main.jsx`. Two locales: `src/locales/fr.json` and `src/locales/en.json`. **French is the default and fallback.**

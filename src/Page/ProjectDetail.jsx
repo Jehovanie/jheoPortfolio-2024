@@ -68,6 +68,7 @@ const Lightbox = ({ images, startIndex, title, onClose, t }) => {
 	return createPortal(
 		<div
 			className="pd-lightbox"
+			data-theme="dark"
 			role="dialog"
 			aria-modal="true"
 			aria-label={title}
