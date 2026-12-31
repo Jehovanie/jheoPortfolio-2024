@@ -27,7 +27,7 @@
 
 .messenger-icon {
 	font-size: 1.8rem;
-	color: white;
+	color: var(--color-white);
 }
 
 @keyframes pulse {
@@ -45,7 +45,7 @@
 	max-width: calc(100vw - 4rem);
 	background: var(--color-bg-variant);
 	border-radius: 1rem;
-	box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+	box-shadow: 0 10px 40px rgba(0, 0, 0, calc(0.3 * var(--shadow-strength)));
 	animation: slideUp 0.3s ease-out;
 	overflow: hidden;
 }
@@ -202,6 +202,7 @@
 
 .send-btn:hover {
 	background: var(--color-primary-variant);
+	color: var(--color-white);
 	transform: translateY(-2px);
 	box-shadow: 0 4px 15px rgba(77, 181, 255, 0.3);
 }
@@ -254,4 +255,27 @@
 		flex-direction: row;
 		justify-content: center;
 	}
+}
+
+/* ── Thème clair ── */
+[data-theme="light"] .messenger-bubble {
+	background: var(--color-primary);
+}
+
+[data-theme="light"] .messenger-icon {
+	color: #fff;
+}
+
+[data-theme="light"] .messenger-header {
+	background: linear-gradient(120deg, #10225c, #126bd0);
+}
+
+[data-theme="light"] .form-group input,
+[data-theme="light"] .form-group textarea {
+	border-color: var(--card-border);
+}
+
+[data-theme="light"] .form-group input:focus,
+[data-theme="light"] .form-group textarea:focus {
+	border-color: var(--color-primary);
 }

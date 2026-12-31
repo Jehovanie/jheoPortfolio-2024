@@ -4,60 +4,72 @@ import PropTypes from "prop-types";
 import { useScrollAnimationChildren } from "../../hooks/useScrollAnimation";
 import "./experience.css";
 
+import { FaLinux, FaNetworkWired, FaRobot } from "react-icons/fa6";
+import { MdOutlineEditNote } from "react-icons/md";
+import { TbApi, TbBolt } from "react-icons/tb";
+import {
+	SiDocker,
+	SiExpo,
+	SiFastapi,
+	SiGit,
+	SiGrafana,
+	SiJira,
+	SiOpenai,
+	SiPortainer,
+	SiPrometheus,
+	SiPython,
+	SiStripe,
+	SiTrello,
+	SiVuedotjs,
+} from "react-icons/si";
+
 import {
 	angular,
-	graphql,
+	docker,
+	gitlab,
 	javascript,
-	laravel,
 	mongodb,
 	mysql,
 	nextjs,
 	nodejs,
 	php,
 	postgresql,
-	react,
 	reactNative,
 	symfony,
+	tailwind,
 	typescript,
-	docker,
-	gitlab,
-	github
 } from "@/constant/svg";
 
-/* Les technos sont regroupées par usage : on lit la stack d'un coup d'œil
-   au lieu de survoler chaque logo pour découvrir son nom. */
+/* Les technos sont regroupées par usage, comme dans le CV : on lit la stack
+   d'un coup d'œil au lieu de survoler chaque logo pour découvrir son nom.
+   `icon` = SVG du projet, `Icon` = composant react-icons (teinté par `color`),
+   `labelKey` = libellé à traduire. */
 const techGroups = [
 	{
-		id: "languages",
+		id: "ai",
 		items: [
-			{ name: "PHP", icon: php },
-			{ name: "Javascript", icon: javascript },
-			{ name: "Typescript", icon: typescript },
-		],
-	},
-	{
-		id: "frontend",
-		items: [
-			{ name: "React", icon: react },
-			{ name: "React Native", icon: reactNative },
-			{ name: "NextJs", icon: nextjs },
-			{ name: "Angular", icon: angular },
+			{ name: "Claude Code", Icon: FaRobot, color: "#d97757" },
+			{ name: "OpenAI Codex", Icon: SiOpenai },
+			{ name: "Prompts", labelKey: "experience.promptDesign", Icon: MdOutlineEditNote },
 		],
 	},
 	{
 		id: "backend",
 		items: [
 			{ name: "Symfony", icon: symfony },
-			{ name: "Laravel", icon: laravel },
-			{ name: "Node", icon: nodejs },
-			{ name: "GraphQL", icon: graphql },
+			{ name: "API Platform", Icon: TbApi, color: "#38a9b4" },
+			{ name: "FastAPI", Icon: SiFastapi, color: "#009688" },
+			{ name: "Node.js", icon: nodejs },
+			{ name: "Next.js", icon: nextjs },
+			{ name: "Mercure", Icon: TbBolt, color: "#f5a623" },
+			{ name: "Stripe", Icon: SiStripe, color: "#8f88ff" },
 		],
 	},
 	{
 		id: "database",
 		items: [
-			{ name: "MySql", icon: mysql },
-			{ name: "PostgreSql", icon: postgresql },
+			{ name: "PostgreSQL", icon: postgresql },
+			{ name: "MySQL", icon: mysql },
 			{ name: "MongoDB", icon: mongodb },
 		],
 	},
@@ -65,8 +77,40 @@ const techGroups = [
 		id: "devops",
 		items: [
 			{ name: "Docker", icon: docker },
+			{ name: "Docker Swarm", Icon: SiDocker, color: "#2496ed" },
+			{ name: "Portainer", Icon: SiPortainer, color: "#13bef9" },
+			{ name: "Linux", Icon: FaLinux },
+			{ name: "Tailscale", Icon: FaNetworkWired },
 			{ name: "GitLab CI/CD", icon: gitlab },
-			{ name: "GitHub Action", icon: github },
+			{ name: "Prometheus", Icon: SiPrometheus, color: "#e6522c" },
+			{ name: "Grafana", Icon: SiGrafana, color: "#f46800" },
+		],
+	},
+	{
+		id: "languages",
+		items: [
+			{ name: "Python", Icon: SiPython, color: "#4b8bbe" },
+			{ name: "PHP", icon: php },
+			{ name: "TypeScript", icon: typescript },
+			{ name: "JavaScript", icon: javascript },
+		],
+	},
+	{
+		id: "frontend",
+		items: [
+			{ name: "Vue.js", Icon: SiVuedotjs, color: "#4fc08d" },
+			{ name: "Angular", icon: angular },
+			{ name: "React Native", icon: reactNative },
+			{ name: "Expo", Icon: SiExpo },
+			{ name: "Tailwind", icon: tailwind },
+		],
+	},
+	{
+		id: "tools",
+		items: [
+			{ name: "Git", Icon: SiGit, color: "#f05032" },
+			{ name: "Trello", Icon: SiTrello, color: "#4c9aff" },
+			{ name: "Jira", Icon: SiJira, color: "#4c9aff" },
 		],
 	},
 ];
@@ -89,8 +133,16 @@ const TechGroup = ({ group }) => {
 				{group.items.map((tech) => (
 					<li key={tech.name} className="experience__tech">
 						{/* Le nom est déjà affiché juste en dessous : l'image reste décorative. */}
-						<img src={tech.icon} alt="" aria-hidden="true" />
-						<span>{tech.name}</span>
+						{tech.Icon ? (
+							<tech.Icon
+								className="experience__tech-icon"
+								style={{ color: tech.color }}
+								aria-hidden="true"
+							/>
+						) : (
+							<img src={tech.icon} alt="" aria-hidden="true" />
+						)}
+						<span>{tech.labelKey ? t(tech.labelKey) : tech.name}</span>
 					</li>
 				))}
 			</ul>
@@ -104,7 +156,10 @@ TechGroup.propTypes = {
 		items: PropTypes.arrayOf(
 			PropTypes.shape({
 				name: PropTypes.string.isRequired,
-				icon: PropTypes.string.isRequired,
+				labelKey: PropTypes.string,
+				icon: PropTypes.string,
+				Icon: PropTypes.elementType,
+				color: PropTypes.string,
 			})
 		).isRequired,
 	}).isRequired,

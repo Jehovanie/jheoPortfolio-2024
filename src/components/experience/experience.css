@@ -47,11 +47,13 @@
   padding: 1rem 0.5rem;
   border-radius: 1rem;
   background: var(--color-bg-variant);
-  border: 1px solid transparent;
+  border: 1px solid var(--card-border);
+  box-shadow: var(--card-shadow);
   transition: var(--transition);
 }
 
-.experience__tech img {
+.experience__tech img,
+.experience__tech-icon {
   width: 36px;
   height: 36px;
   object-fit: contain;
@@ -67,7 +69,8 @@
 }
 
 .experience__tech:hover {
-  background: transparent;
+  background: var(--card-hover-bg);
+  box-shadow: var(--card-hover-shadow);
   border-color: var(--color-primary);
   transform: translateY(-4px);
 }
@@ -99,7 +102,8 @@
     gap: 2.75rem;
   }
 
-  .experience__tech img {
+  .experience__tech img,
+  .experience__tech-icon {
     width: 42px;
     height: 42px;
   }

@@ -12,13 +12,15 @@
 			"project": "Projets",
 			"contact": "Contact",
 			"language": "Langue",
+			"lightTheme": "Passer au thème clair",
+			"darkTheme": "Passer au thème sombre",
 			"openMenu": "Ouvrir le menu",
 			"closeMenu": "Fermer le menu"
 		},
 		"presentation": {
 			"greeting": "Bonjour👋, Moi c'est Jehovanie,",
-			"title": "Developpeur FullStack",
-			"subtitle": "Diplômé en Mathématiques et Informatique | Expertise en developpement et analyse des données",
+			"title": "Développeur FullStack",
+			"subtitle": "Intégration applicative, API et outils d'IA | 4 ans d'expérience | Disponible en télétravail",
 			"scrollDown": "scrool down",
 			"downloadCV": "Télécharger CV",
 			"contact": "Let's Talk",
@@ -28,15 +30,15 @@
 		"about": {
 			"subtitle": "Apprendre à connaître...",
 			"title": "A propos de moi",
-			"description": "Développeur web et mobile full-stack, toujours en quête d'apprentissage et d'élargissement de mes compétences. Enthousiaste et passionné par le monde du développement, je suis un développeur qui s'immerge avec ferveur dans les défis et les opportunités offerts par le domaine de l'informatique. Ma passion pour la programmation va bien au-delà des simples compétences techniques,c'est une véritable expression de ma créativité et de mon engagement en faveur de l'innovation...",
+			"description": "Développeur full-stack avec 4 ans d'expérience, à l'aise sur le développement, l'intégration applicative, les bases de données et le déploiement en production. J'ai assuré la coordination technique d'une équipe de 4 développeurs sur un projet.",
 			"experience": "Experience",
-			"experienceYears": "+4ans",
+			"experienceYears": "4 ans",
 			"clients": "Clients",
 			"clientsCount": "+10",
 			"projects": "Projets",
 			"projectsCount": "+20",
 			"contact": "Let's Talk",
-			"textSelling": "Si vous recherchez un développeur web créatif et passionné, capable de travailler en équipe pour créer des solutions sur mesure, n'hésitez pas à me contacter. Je suis toujours à la recherche de nouveaux défis et j'ai hâte de collaborer avec vous pour réaliser vos projets web les plus ambitieux.",
+			"textSelling": "Utilisateur d'outils d'IA (Claude Code, OpenAI Codex), je souhaite mettre cette base technique au service de la connexion des agents IA aux systèmes d'information. Je suis disponible en télétravail uniquement : si vous avez un projet en tête, n'hésitez pas à me contacter.",
 			"orbit": {
 				"aria": "Schéma des compétences : développement web et mobile, avec l'interface, le web, iOS, Android, la base de données, l'API, le cloud et la sécurité reliés au cœur du métier",
 				"uiux": "UI/UX",
@@ -55,34 +57,37 @@
 			"framing": {
 				"title": "Cadrage du projet",
 				"desc1": "Définition des exigences fonctionnelles et techniques.",
-				"desc2": "Analyse et recommandation des outils technologiques requis pour une production efficace."
+				"desc2": "Coordination technique d'une équipe : suivi des tâches et accompagnement vers les objectifs."
 			},
 			"design": {
 				"title": "Conception du projet",
-				"desc1": "Conception de base de données.",
-				"desc2": "Automatisation de la collecte de données web via scraping"
+				"desc1": "Conception et administration de bases de données.",
+				"desc2": "Optimisation des requêtes SQL sur de grands volumes."
 			},
 			"development": {
 				"title": "Développement",
-				"desc1": "Conception et intégration des composants UI",
-				"desc2": "Intégration d'un système de login via API dans une architecture front/back"
+				"desc1": "Applications web et mobiles, du front-end au back-end.",
+				"desc2": "Intégration d'API et de services tiers : paiement Stripe, temps réel, cartographie."
 			},
 			"deployment": {
 				"title": "Déploiement et maintenance",
-				"desc1": "Contrôle qualité, maintenance et amélioration des performances.",
-				"desc2": "Conception et mise en place d'une infrastructure complète pour l'intégration et le déploiement continus (CI/CD)."
+				"desc1": "Mise en production avec Docker et GitLab CI/CD.",
+				"desc2": "Suivi des performances, surveillance des environnements et résolution des incidents."
 			}
 		},
 		"experience": {
-			"subtitle": "Quel compétences j'ai... ?",
-			"title": "Stack technologie",
+			"subtitle": "Quelles compétences j'ai... ?",
+			"title": "Compétences clés",
 			"categories": {
+				"ai": "IA & Agents",
 				"languages": "Langages",
 				"frontend": "Front-end & Mobile",
-				"backend": "Back-end & API",
-				"database": "Bases de données",
-				"devops": "DevOps & CI/CD"
-			}
+				"backend": "API & Intégration",
+				"database": "Données",
+				"devops": "Infrastructure & Supervision",
+				"tools": "Outils"
+			},
+			"promptDesign": "Conception de prompts"
 		},
 		"project": {
 			"subtitle": "Mes travaux récents...",
@@ -205,7 +210,7 @@
 		},
 		"footer": {
 			"title": "Portfolio",
-			"description": "Développeur full-stack web & mobile avec 4+ ans d'expérience, expert en PHP, JavaScript/TypeScript et les frameworks React, Angular, Node.js. Spécialisé en bases de données, design systems et architectures web performantes. Autonome, rigoureux et engagé dans les environnements agiles.",
+			"description": "Développeur full-stack avec 4 ans d'expérience : intégration applicative, API, bases de données et déploiement en production. Utilisateur d'outils d'IA (Claude Code, OpenAI Codex). Disponible en télétravail.",
 			"links": "Liens rapides",
 			"me": "Moi",
 			"about": "A propos de moi",
@@ -231,80 +236,124 @@
 			"present": "Présent",
 			"items": [
 				{
-					"period": "Juillet 2020 – Décembre 2020",
-					"role": "Développeur Front-End",
-					"company": "SAYNA",
-					"location": "Remote",
-					"type": "Emploi",
-					"description": "Traduction de maquettes graphiques en pages web fonctionnelles. Mise en place du responsive design pour assurer l'adaptation sur tous types d'écrans.",
-					"techs": [
-						"HTML",
-						"CSS",
-						"Tailwind",
-						"JavaScript",
-						"TypeScript",
-						"Laravel",
-						"Angular",
-						"Git"
-					]
-				},
-				{
-					"period": "Janvier 2022 – Septembre 2025",
+					"period": "Juin 2022 – Novembre 2026",
 					"role": "Développeur FullStack",
 					"company": "GeoMadagascar",
-					"location": "Madagascar · Présentiel",
+					"location": "Antananarivo, Madagascar",
 					"type": "Emploi",
-					"description": "Contribution au développement front-end et back-end de divers projets. Gestion de la base de données et optimisation des requêtes SQL. Mise en production et supervision active des performances applicatives.",
+					"description": "Conception, développement et maintenance de fonctionnalités front-end et back-end pour plusieurs applications web et mobiles.",
+					"highlights": [
+						"Coordination technique et encadrement d'une équipe de 4 développeurs sur un projet",
+						"Conception et administration de bases de données, optimisation SQL sur de grands volumes",
+						"Mise en production et exploitation : déploiement, suivi des performances, résolution des incidents",
+						"Intégration de solutions cartographiques pour exploiter des données géolocalisées en France"
+					],
 					"techs": [
 						"PHP",
+						"PHPUnit",
 						"Symfony",
-						"Laravel",
+						"Python",
+						"FastAPI",
 						"JavaScript",
+						"Twig",
+						"Apache",
 						"MySQL",
 						"PostgreSQL",
-						"Twig",
 						"Mercure",
 						"Leaflet",
 						"MapLibre",
+						"GeoJSON",
+						"GitLab",
+						"Docker",
+						"Portainer",
+						"Grafana",
+						"Tailscale"
+					]
+				},
+				{
+					"period": "Mai 2025 – Juillet 2025",
+					"role": "Développeur FullStack",
+					"company": "App-Proz",
+					"location": "Maurice · Télétravail, temps partiel",
+					"type": "Freelance",
+					"description": "Plateforme reliant les formateurs et les organisateurs de formations autour de la publication de missions.",
+					"highlights": [
+						"Intégration du paiement Stripe et gestion du processus de transaction",
+						"Interface adaptée à tous les appareils, avec cartographie Leaflet",
+						"Optimisation des performances et amélioration de l'expérience utilisateur"
+					],
+					"techs": [
+						"Next.js",
+						"TypeScript",
+						"Prisma",
+						"Tailwind",
+						"Leaflet",
 						"Git"
 					]
 				},
 				{
-					"period": "Janvier 2025 – Présent",
+					"period": "Janvier 2025 – Juin 2025",
 					"role": "Développeur FullStack",
-					"company": "Projet TicketUp",
+					"company": "TicketUp",
 					"location": "Projet personnel",
 					"type": "Personnel",
-					"description": "Application mobile de vente de billets en ligne et gestion d'événements. Les organisateurs publient leurs événements et gèrent les accès via un tableau de bord intuitif.",
+					"description": "Application mobile de billetterie et de gestion d'événements, avec tableau de bord pour les organisateurs.",
+					"highlights": [
+						"Intervention sur toutes les couches de l'application, de l'interface à la logique serveur",
+						"Analyse et amélioration des requêtes SQL pour optimiser les performances"
+					],
 					"techs": [
 						"React Native",
 						"Angular",
 						"TypeScript",
+						"Node.js",
 						"Symfony",
 						"API Platform",
+						"MySQL",
 						"PostgreSQL",
-						"NodeJS",
 						"Mercure",
-						"Git"
-					]
-				},
-				{
-					"period": "Mai 2025 – Juin 2025",
-					"role": "Développeur FullStack",
-					"company": "Projet App-Proz",
-					"location": "Maurice · Télétravail",
-					"type": "Freelance",
-					"description": "Plateforme en ligne facilitant l'accès à l'emploi pour les formateurs et permettant aux organisateurs de formations de publier leurs missions. Interface responsive et optimisation des requêtes avec Prisma.",
-					"techs": [
-						"NextJS",
-						"TypeScript",
-						"Tailwind",
-						"Prisma",
 						"Git"
 					]
 				}
 			]
 		},
-		"download.cv": "Télécharger mon CV"
+		"download.cv": "Télécharger mon CV",
+		"education": {
+			"subtitle": "Mes études...",
+			"title": "Formation & Langues",
+			"degreesTitle": "Formation",
+			"languagesTitle": "Langues",
+			"degrees": [
+				{
+					"year": "2022",
+					"title": "Master I — Mathématique, Informatique et Statistique Appliquée",
+					"school": "Université d'Antananarivo (Ankatso)"
+				},
+				{
+					"year": "2021",
+					"title": "Licence — Mathématique, Informatique",
+					"school": "Université d'Antananarivo (Ankatso)"
+				},
+				{
+					"year": "2017",
+					"title": "Baccalauréat — Série C",
+					"school": "Lycée Ambohidratrimo"
+				}
+			],
+			"languages": [
+				{
+					"name": "Malagasy",
+					"level": "Courant"
+				},
+				{
+					"name": "Français",
+					"level": "Courant"
+				},
+				{
+					"name": "Anglais",
+					"level": "Professionnel"
+				}
+			]
+		}
 	}
 }

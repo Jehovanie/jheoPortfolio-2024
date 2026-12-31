@@ -4,7 +4,7 @@
 	left: 0;
 	width: 100%;
 	z-index: 1000;
-	background: rgba(0, 0, 0, 0.1);
+	background: var(--color-nav-bg);
 }
 
 .fix_nav {
@@ -53,7 +53,7 @@
 	top: 4rem;
 	width: 100%;
 	z-index: 100;
-	background-color: rgba(26, 21, 45, 0.9);
+	background-color: var(--color-menu-bg);
 }
 
 .content_nav_link_mobile a {
@@ -95,8 +95,8 @@
 	align-items: center;
 	padding: 2px;
 	border-radius: 2rem;
-	background: rgba(255, 255, 255, 0.07);
-	border: 1px solid rgba(255, 255, 255, 0.12);
+	background: rgba(var(--rgb-contrast), 0.07);
+	border: 1px solid rgba(var(--rgb-contrast), 0.12);
 }
 
 .lang_switch__option {
@@ -119,6 +119,28 @@
 .lang_switch__option.active {
 	background: var(--color-primary);
 	color: var(--color-bg);
+}
+
+/* ── Bascule clair / sombre ── */
+.theme_toggle {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	flex-shrink: 0;
+	width: 2rem;
+	height: 2rem;
+	border-radius: 50%;
+	background: rgba(var(--rgb-contrast), 0.07);
+	border: 1px solid rgba(var(--rgb-contrast), 0.12);
+	color: var(--color-white);
+	font-size: 0.95rem;
+	cursor: pointer;
+	transition: var(--transition);
+}
+
+.theme_toggle:hover {
+	color: var(--color-primary);
+	border-color: var(--color-primary);
 }
 
 /* ── Bouton CV ──
@@ -150,6 +172,7 @@
 }
 
 .lang_switch__option:focus-visible,
+.theme_toggle:focus-visible,
 .navbar__cv:focus-visible,
 .menu_button:focus-visible {
 	outline: 2px solid var(--color-primary);
@@ -216,10 +239,16 @@
 
 	.content_fix_nav .title_navbar {
 		font-size: 1.25rem;
+		white-space: nowrap;
 	}
 
 	.content_drop_lang_and_menu {
 		gap: 0.6rem;
+	}
+
+	.content_drop_lang_and_menu .theme_toggle {
+		width: 1.75rem;
+		height: 1.75rem;
 	}
 
 	.content_drop_lang_and_menu .lang_switch__option {
@@ -231,4 +260,36 @@
 		padding: 0.35rem 0.6rem;
 		font-size: 0.75rem;
 	}
+}
+
+/* Le libellé « CV » cède la place : l'icône seule reste, nommée par aria-label. */
+@media screen and (max-width: 430px) {
+	.content_drop_lang_and_menu .navbar__cv {
+		padding: 0.45rem 0.55rem;
+	}
+
+	.content_drop_lang_and_menu .navbar__cv span {
+		display: none;
+	}
+}
+
+@media screen and (max-width: 350px) {
+	.content_fix_nav .title_navbar {
+		font-size: 1rem;
+	}
+
+	.content_drop_lang_and_menu {
+		gap: 0.35rem;
+	}
+}
+
+/* L'ombre posée par GSAP au défilement est calibrée pour le thème sombre. */
+[data-theme="light"] .content_fix_nav {
+	box-shadow: 0 1px 0 var(--card-border), 0 6px 20px rgba(20, 32, 74, 0.05) !important;
+}
+
+[data-theme="light"] .nav_content_link a.active,
+[data-theme="light"] .nav_content_link a:hover {
+	color: var(--color-primary);
+	border-bottom-color: var(--color-primary);
 }

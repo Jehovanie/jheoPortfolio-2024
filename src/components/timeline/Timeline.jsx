@@ -6,9 +6,9 @@ import "./timeline.css";
 const typeColors = {
     Emploi: "var(--color-primary)",
     Job: "var(--color-primary)",
-    Personnel: "#a78bfa",
-    Personal: "#a78bfa",
-    Freelance: "#34d399",
+    Personnel: "var(--color-violet)",
+    Personal: "var(--color-violet)",
+    Freelance: "var(--color-green)",
 };
 
 const Timeline = () => {
@@ -51,6 +51,11 @@ const Timeline = () => {
                                     <span className="timeline_location"> · {item.location}</span>
                                 </p>
                                 <p className="timeline_description">{item.description}</p>
+                                <ul className="timeline_highlights">
+                                    {item.highlights.map((highlight) => (
+                                        <li key={highlight}>{highlight}</li>
+                                    ))}
+                                </ul>
                                 <div className="timeline_techs">
                                     {item.techs.map((tech) => (
                                         <span key={tech} className="timeline_tech_tag">

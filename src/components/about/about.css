@@ -35,7 +35,8 @@
 
 .about__card {
 	background: var(--color-bg-variant);
-	border: 1px solid transparent;
+	border: 1px solid var(--card-border);
+	box-shadow: var(--card-shadow);
 	border-radius: 1rem;
 	/* Rembourrage latéral réduit : à 3 cartes sur une ligne étroite, 1rem de
 	   chaque côté ne laissait pas la place au mot « Experience ». */
@@ -49,7 +50,8 @@
 }
 
 .about__card:hover {
-	background: transparent;
+	background: var(--card-hover-bg);
+	box-shadow: var(--card-hover-shadow);
 	border-color: var(--color-primary-variant);
 	cursor: default;
 }

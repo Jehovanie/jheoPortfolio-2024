@@ -12,13 +12,15 @@
 			"project": "Projects",
 			"contact": "Contact",
 			"language": "Language",
+			"lightTheme": "Switch to light theme",
+			"darkTheme": "Switch to dark theme",
 			"openMenu": "Open menu",
 			"closeMenu": "Close menu"
 		},
 		"presentation": {
 			"greeting": "Hello👋, I'm Jehovanie,",
 			"title": "FullStack Developer",
-			"subtitle": "Graduate in Mathematics and Computer Science | Expertise in development and data analysis",
+			"subtitle": "Application integration, APIs and AI tools | 4 years of experience | Available remotely",
 			"scrollDown": "scroll down",
 			"downloadCV": "Download CV",
 			"contact": "Let's Talk",
@@ -28,15 +30,15 @@
 		"about": {
 			"subtitle": "Get to know...",
 			"title": "About Me",
-			"description": "Full-stack web and mobile developer, always seeking to learn and expand my skills. Enthusiastic and passionate about the world of development, I am a developer who immerses myself with fervor in the challenges and opportunities offered by the field of computing. My passion for programming goes far beyond simple technical skills, it is a true expression of my creativity and my commitment to innovation...",
+			"description": "Full-stack developer with 4 years of experience, comfortable with development, application integration, databases and production deployment. I handled the technical coordination of a team of 4 developers on a project.",
 			"experience": "Experience",
-			"experienceYears": "+4 years",
+			"experienceYears": "4 years",
 			"clients": "Clients",
 			"clientsCount": "+10",
 			"projects": "Projects",
 			"projectsCount": "+20",
 			"contact": "Let's Talk",
-			"textSelling": "If you are looking for a creative and passionate web developer, capable of working in a team to create custom solutions, do not hesitate to contact me. I am always looking for new challenges and I look forward to collaborating with you to realize your most ambitious web projects.",
+			"textSelling": "As a user of AI tools (Claude Code, OpenAI Codex), I want to put this technical foundation to work connecting AI agents to information systems. I am available for remote work only: if you have a project in mind, do not hesitate to contact me.",
 			"orbit": {
 				"aria": "Skills diagram: web and mobile development, with UI, web, iOS, Android, database, API, cloud and security connected to the core",
 				"uiux": "UI/UX",
@@ -55,34 +57,37 @@
 			"framing": {
 				"title": "Project Framing",
 				"desc1": "Definition of functional and technical requirements.",
-				"desc2": "Analysis and recommendation of technological tools required for efficient production."
+				"desc2": "Technical coordination of a team: task tracking and support towards the objectives."
 			},
 			"design": {
 				"title": "Project Design",
-				"desc1": "Database design.",
-				"desc2": "Automation of web data collection via scraping"
+				"desc1": "Database design and administration.",
+				"desc2": "SQL query optimization on large volumes of data."
 			},
 			"development": {
 				"title": "Development",
-				"desc1": "Design and integration of UI components",
-				"desc2": "Integration of a login system via API in a front/back architecture"
+				"desc1": "Web and mobile applications, from front-end to back-end.",
+				"desc2": "API and third-party service integration: Stripe payments, real time, maps."
 			},
 			"deployment": {
 				"title": "Deployment and Maintenance",
-				"desc1": "Quality control, maintenance and performance improvement.",
-				"desc2": "Design and implementation of a complete infrastructure for continuous integration and deployment (CI/CD)."
+				"desc1": "Production releases with Docker and GitLab CI/CD.",
+				"desc2": "Performance tracking, environment monitoring and incident resolution."
 			}
 		},
 		"experience": {
 			"subtitle": "What skills do I have...?",
-			"title": "My Experience",
+			"title": "Key Skills",
 			"categories": {
+				"ai": "AI & Agents",
 				"languages": "Languages",
 				"frontend": "Front-end & Mobile",
-				"backend": "Back-end & API",
-				"database": "Databases",
-				"devops": "DevOps & CI/CD"
-			}
+				"backend": "API & Integration",
+				"database": "Data",
+				"devops": "Infrastructure & Monitoring",
+				"tools": "Tools"
+			},
+			"promptDesign": "Prompt design"
 		},
 		"project": {
 			"subtitle": "My recent work...",
@@ -205,7 +210,7 @@
 		},
 		"footer": {
 			"title": "Portfolio",
-			"description": "Full-stack web & mobile developer with 4+ years of experience, expert in PHP, JavaScript/TypeScript and frameworks React, Angular, Node.js. Specialized in databases, design systems and high-performance web architectures. Autonomous, rigorous and committed in agile environments.",
+			"description": "Full-stack developer with 4 years of experience: application integration, APIs, databases and production deployment. User of AI tools (Claude Code, OpenAI Codex). Available remotely.",
 			"links": "Quick Links",
 			"me": "Me",
 			"about": "About Me",
@@ -231,80 +236,124 @@
 			"present": "Present",
 			"items": [
 				{
-					"period": "July 2020 – December 2020",
-					"role": "Front-End Developer",
-					"company": "SAYNA",
-					"location": "Remote",
-					"type": "Job",
-					"description": "Translating graphic mockups into functional web pages. Implemented responsive design to ensure adaptation across all screen sizes.",
-					"techs": [
-						"HTML",
-						"CSS",
-						"Tailwind",
-						"JavaScript",
-						"TypeScript",
-						"Laravel",
-						"Angular",
-						"Git"
-					]
-				},
-				{
-					"period": "January 2022 – September 2025",
+					"period": "June 2022 – November 2026",
 					"role": "FullStack Developer",
 					"company": "GeoMadagascar",
-					"location": "Madagascar · On-site",
+					"location": "Antananarivo, Madagascar",
 					"type": "Job",
-					"description": "Contributed to front-end and back-end development of various projects. Database management and SQL query optimization. Production deployment and active supervision of application performance.",
+					"description": "Design, development and maintenance of front-end and back-end features for several web and mobile applications.",
+					"highlights": [
+						"Technical coordination and supervision of a team of 4 developers on a project",
+						"Database design and administration, SQL optimization on large volumes of data",
+						"Production and operations: deployment, performance tracking, incident resolution",
+						"Integration of mapping solutions to make use of geolocated data in France"
+					],
 					"techs": [
 						"PHP",
+						"PHPUnit",
 						"Symfony",
-						"Laravel",
+						"Python",
+						"FastAPI",
 						"JavaScript",
+						"Twig",
+						"Apache",
 						"MySQL",
 						"PostgreSQL",
-						"Twig",
 						"Mercure",
 						"Leaflet",
 						"MapLibre",
+						"GeoJSON",
+						"GitLab",
+						"Docker",
+						"Portainer",
+						"Grafana",
+						"Tailscale"
+					]
+				},
+				{
+					"period": "May 2025 – July 2025",
+					"role": "FullStack Developer",
+					"company": "App-Proz",
+					"location": "Mauritius · Remote, part-time",
+					"type": "Freelance",
+					"description": "Platform connecting trainers and training organizers around the publication of assignments.",
+					"highlights": [
+						"Stripe payment integration and transaction process management",
+						"Interface suited to all devices, with Leaflet maps",
+						"Performance optimization and user experience improvements"
+					],
+					"techs": [
+						"Next.js",
+						"TypeScript",
+						"Prisma",
+						"Tailwind",
+						"Leaflet",
 						"Git"
 					]
 				},
 				{
-					"period": "January 2025 – Present",
+					"period": "January 2025 – June 2025",
 					"role": "FullStack Developer",
-					"company": "TicketUp Project",
+					"company": "TicketUp",
 					"location": "Personal project",
 					"type": "Personal",
-					"description": "Mobile app for online ticket sales and event management. Organizers can publish events and manage access through an intuitive dashboard.",
+					"description": "Mobile app for ticketing and event management, with a dashboard for organizers.",
+					"highlights": [
+						"Worked on every layer of the application, from the interface to the server logic",
+						"Analysis and improvement of SQL queries to optimize performance"
+					],
 					"techs": [
 						"React Native",
 						"Angular",
 						"TypeScript",
+						"Node.js",
 						"Symfony",
 						"API Platform",
+						"MySQL",
 						"PostgreSQL",
-						"NodeJS",
 						"Mercure",
-						"Git"
-					]
-				},
-				{
-					"period": "May 2025 – June 2025",
-					"role": "FullStack Developer",
-					"company": "App-Proz Project",
-					"location": "Mauritius · Remote",
-					"type": "Freelance",
-					"description": "Online platform to help trainers find employment and allow training organizers to publish missions. Responsive UI and database query optimization with Prisma.",
-					"techs": [
-						"NextJS",
-						"TypeScript",
-						"Tailwind",
-						"Prisma",
 						"Git"
 					]
 				}
 			]
 		},
-		"download.cv": "Download my CV"
+		"download.cv": "Download my CV",
+		"education": {
+			"subtitle": "My studies...",
+			"title": "Education & Languages",
+			"degreesTitle": "Education",
+			"languagesTitle": "Languages",
+			"degrees": [
+				{
+					"year": "2022",
+					"title": "Master I — Mathematics, Computer Science and Applied Statistics",
+					"school": "University of Antananarivo (Ankatso)"
+				},
+				{
+					"year": "2021",
+					"title": "Bachelor's Degree — Mathematics, Computer Science",
+					"school": "University of Antananarivo (Ankatso)"
+				},
+				{
+					"year": "2017",
+					"title": "Baccalaureate — Série C",
+					"school": "Lycée Ambohidratrimo"
+				}
+			],
+			"languages": [
+				{
+					"name": "Malagasy",
+					"level": "Fluent"
+				},
+				{
+					"name": "French",
+					"level": "Fluent"
+				},
+				{
+					"name": "English",
+					"level": "Professional"
+				}
+			]
+		}
 	}
 }

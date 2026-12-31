@@ -33,8 +33,10 @@ const Ending = () => {
 		<section
 			id="contact"
 			className="ending_container"
+			/* Texte posé sur une photo assombrie : reste sombre dans les deux thèmes. */
+			data-theme="dark"
 			style={{
-				backgroundImage: `linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), url(${bg})`,
+				backgroundImage: `var(--ending-overlay), url(${bg})`,
 				backgroundSize: 'cover',
 				backgroundPosition: 'center',
 				backgroundRepeat: 'no-repeat',
